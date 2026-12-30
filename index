@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chessboxing — Championnat du monde 2026</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .videos {
+      display: grid;
+      gap: 16px;
+    }
+
+    .video-link {
+      display: block;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      color: #c00;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .video-link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Chessboxing — Championnat du monde 2026</h1>
+
+    <section class="videos" aria-label="Vidéos du championnat">
+      <a class="video-link"
+         href="https://www.youtube.com/watch?v=X4Uf0Fh8X34&t=745s"
+         target="_blank"
+         rel="noopener noreferrer">
+        ▶ 2026 World Quarter-Final
+      </a>
+
+      <a class="video-link"
+         href="https://www.youtube.com/watch?v=caFeDl_JA4k&t=2507s"
+         target="_blank"
+         rel="noopener noreferrer">
+        ▶ 2026 World Semi-Final
+      </a>
+
+      <a class="video-link"
+         href="https://www.youtube.com/watch?v=UNBfFpe8L6U&t=688s"
+         target="_blank"
+         rel="noopener noreferrer">
+        ▶ 2026 World Final
+      </a>
+    </section>
+  </main>
+</body>
+</html>
